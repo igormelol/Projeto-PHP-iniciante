@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquete Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Qual seu Pet Favorito?</h1>
+        <p>Vote em uma das opções abaixo e veja o placar ser atualizado.</p>
+        <form action="processa_voto.php" method="POST">
+            <label>
+                <input type="radio" name="opcao" value="cachorro" required> Cachorro
+            </label>
+            <br><br>
+            <label>
+                <input type="radio" name="opcao" value="gato" required> Gato
+            </label>
+            <button type="submit">VOTAR!</button>
+        </form>
+    </div>
+    </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Cartão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Crie Seu Cartão de Visita</h1>
+        <form action="cartao.php" method="POST">
+            <label for="nome">Nome Completo:</label>
+
+            <input type="text" id="nome" name="nome" required>
+            <label for="cargo">Cargo/Título:</label>
+
+            <input type="text" id="cargo" name="cargo" required>
+            <label for="telefone">Telefone:</label>
+
+            <input type="tel" id="telefone" name="telefone">
+            <label for="cor">Cor de Destaque (Hex):</label>
+
+            <input type="color" id="cor" name="cor" value="#007bff">
+            <button type="submit">Gerar Cartão</button>
+        </form>
+    </div>
+</body>
+</html>

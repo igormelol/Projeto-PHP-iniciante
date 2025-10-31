@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processador de Orçamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calcular Orçamento</h1>
+        <p>Insira os detalhes de até 3 produtos para gerar o total.</p>
+        <form action="orcamento.php" method="POST">
+            <h2>Item 1</h2>
+            <label for="produto1">Nome do Produto:</label>
+            <input type="text" id="produto1" name="produto1" required>
+            <label for="preco1">Preço Unitário (R$):</label>
+            <input type="number" id="preco1" name="preco1" step="0.01" min="0.01" required>
+            <label for="qtd1">Quantidade:</label>
+            <input type="number" id="qtd1" name="qtd1" min="1" required>
+            <hr>
+            <h2>Item 2</h2>
+            <label for="produto2">Nome do Produto:</label>
+            <input type="text" id="produto2" name="produto2">
+            <label for="preco2">Preço Unitário (R$):</label>
+            <input type="number" id="preco2" name="preco2" step="0.01" min="0">
+            <label for="qtd2">Quantidade:</label>
+            <input type="number" id="qtd2" name="qtd2" min="0">
+            <hr>
+            <h2>Item 3</h2>
+            <label for="produto3">Nome do Produto:</label>
+            <input type="text" id="produto3" name="produto3">
+            <label for="preco3">Preço Unitário (R$):</label>
+            <input type="number" id="preco3" name="preco3" step="0.01" min="0">
+            <label for="qtd3">Quantidade:</label>
+            <input type="number" id="qtd3" name="qtd3" min="0">
+            <button type="submit">Gerar Fatura</button>
+        </form>
+    </div>
+</body>
+</html>

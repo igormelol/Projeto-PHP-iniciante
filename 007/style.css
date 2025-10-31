@@ -1,0 +1,77 @@
+/* ... (Mantenha o CSS do Projeto 6: .page-wrapper, .container, h1, etc.) ... */
+
+/* Centraliza o conteúdo da página e melhora espaçamento */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: flex-start; /* alinha ao topo verticalmente (pode mudar para center se quiser centrar verticalmente) */
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+/* Container com largura máxima e centralizado */
+.container.wide {
+    max-width: 600px; /* Tornando o container mais estreito para uma lista */
+    width: 100%;
+    margin: 0 auto; /* garante centralização em navegadores antigos */
+}
+
+/* Título centralizado */
+.container.wide h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Estilos específicos para o To-Do List */
+.add-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.add-form input[type="text"] {
+    flex-grow: 1;
+    padding: 10px;
+}
+
+.add-form button {
+    width: 150px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+.add-form button:hover {
+    background: #0056b3;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.todo-list li {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+}
+
+.empty-list {
+    text-align: center;
+    color: #28a745;
+    font-weight: bold;
+    padding: 20px;
+    border: 1px solid #c3e6cb;
+    background-color: #d4edda;
+    border-radius: 5px;
+}
